@@ -1,6 +1,6 @@
 ---
 email: e21345@eng.pdn.ac.lk
-post: Project Coordinator
+post: Volunteer
 name: "Oshadha Samarakoon"
 photo: ./photos/oshadha_samarakoon.jpg
 otherNames:

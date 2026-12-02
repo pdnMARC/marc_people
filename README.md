@@ -213,6 +213,7 @@ Use one of these exact values for `post`. The People page groups people by role 
 | `Research Engineer` | Engineers, Research Assistants & Coordinators |
 | `Research Assistant` | Engineers, Research Assistants & Coordinators |
 | `Research Intern` | Engineers, Research Assistants & Coordinators |
+| `Adjunct Research Assistant` | Adjunct Research Assistants |
 | `Volunteer` | Volunteers |
 
 The validator (`scripts/validate-people.mjs`) rejects any other value. To add a role, update `allowedRoles` there, `roles` in `google-form/questions.json`, the profile form's drop-down, and the groups in the website's `src/pages/people/index.astro`.

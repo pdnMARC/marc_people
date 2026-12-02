@@ -24,7 +24,7 @@ const Q = {
   statusPast: "Past member",
   currentPosition: "Where are you now? (past members only)",
   projects: "Projects you work on as a researcher",
-  roles: ["Director", "Deputy Director", "Member", "Advisor", "Project Coordinator", "Research Engineer", "Research Assistant", "Research Intern", "Volunteer"],
+  roles: ["Director", "Deputy Director", "Member", "Advisor", "Project Coordinator", "Research Engineer", "Research Assistant", "Research Intern", "Adjunct Research Assistant", "Volunteer"],
 };
 const PROJECTS_API = "https://api.github.com/repos/pdnMARC/marc_projects/contents/projects";
 

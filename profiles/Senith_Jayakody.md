@@ -1,6 +1,6 @@
 ---
 email: senith@eng.pdn.ac.lk
-post: Research Assistant
+post: Adjunct Research Assistant
 name: "Senith Jayakody"
 photo: ./photos/senith_jayakody.jpg
 otherEmails:

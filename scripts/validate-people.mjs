@@ -17,6 +17,7 @@ const allowedRoles = [
   "Research Engineer",
   "Research Assistant",
   "Research Intern",
+  "Adjunct Research Assistant",
   "Volunteer",
 ];
 
